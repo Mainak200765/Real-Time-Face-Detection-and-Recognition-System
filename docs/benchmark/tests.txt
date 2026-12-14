@@ -1,0 +1,15 @@
+test_frame_display_and_disconnect (test_project.DashboardTests.test_frame_display_and_disconnect) ... ok
+test_blank (test_project.Tests.test_blank) ... ok
+test_cooldown (test_project.Tests.test_cooldown) ... ok
+test_dark (test_project.Tests.test_dark) ... ok
+test_live_black (test_project.Tests.test_live_black) ... ok
+test_noisy (test_project.Tests.test_noisy) ... ok
+test_nonimage (test_project.Tests.test_nonimage) ... ok
+test_rates (test_project.Tests.test_rates) ... ok
+test_threshold (test_project.Tests.test_threshold) ... ok
+test_two_faces (test_project.Tests.test_two_faces) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.299s
+
+OK

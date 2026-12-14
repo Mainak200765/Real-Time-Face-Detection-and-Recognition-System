@@ -1,0 +1,906 @@
+{
+  "timing": {
+    "repetitions": 20,
+    "units": "ms",
+    "stages": {
+      "clahe": {
+        "mean": 12.734999400015568,
+        "std": 40.62475943526355,
+        "fps": 78.5237571349063
+      },
+      "nlm": {
+        "mean": 224.01033670000174,
+        "std": 40.04939639537825,
+        "fps": 4.464079714942869
+      },
+      "hog": {
+        "mean": 47.12347569999338,
+        "std": 3.8779467370151135,
+        "fps": 21.22084555830292
+      },
+      "encoder": {
+        "mean": 124.7646166999914,
+        "std": 9.83888720166899,
+        "fps": 8.015092952231777
+      },
+      "raw": {
+        "mean": 187.10866179999357,
+        "std": 15.95648777614009,
+        "fps": 5.344488012366482
+      },
+      "both": {
+        "mean": 330.2455628000132,
+        "std": 29.18874011842061,
+        "fps": 3.0280497685462318
+      }
+    }
+  },
+  "sweep": [
+    {
+      "beta": 1,
+      "sigma": 0,
+      "mode": "raw",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.0,
+      "std": 0.0
+    },
+    {
+      "beta": 1,
+      "sigma": 0,
+      "mode": "clahe",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.20344217458705138,
+      "std": 0.0
+    },
+    {
+      "beta": 1,
+      "sigma": 0,
+      "mode": "nlm",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.29665777087725614,
+      "std": 0.0
+    },
+    {
+      "beta": 1,
+      "sigma": 0,
+      "mode": "both",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.294537240615902,
+      "std": 0.0
+    },
+    {
+      "beta": 1,
+      "sigma": 10,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.2398000188610286,
+      "std": 0.01180102825435699
+    },
+    {
+      "beta": 1,
+      "sigma": 10,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.34266076422275266,
+      "std": 0.012636959399455906
+    },
+    {
+      "beta": 1,
+      "sigma": 10,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.3125706797334379,
+      "std": 0.021695538148811293
+    },
+    {
+      "beta": 1,
+      "sigma": 10,
+      "mode": "both",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.37098732331536655,
+      "std": 0.006987995593010205
+    },
+    {
+      "beta": 1,
+      "sigma": 25,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 1,
+      "sigma": 25,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 1,
+      "mean": 0.4203813505681222,
+      "std": 0.0
+    },
+    {
+      "beta": 1,
+      "sigma": 25,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.40849099463473976,
+      "std": 0.04728358140274222
+    },
+    {
+      "beta": 1,
+      "sigma": 25,
+      "mode": "both",
+      "trials": 5,
+      "detected": 2,
+      "mean": 0.4356502137206799,
+      "std": 0.0002420353098387673
+    },
+    {
+      "beta": 1,
+      "sigma": 40,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 1,
+      "sigma": 40,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 1,
+      "sigma": 40,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 1,
+      "sigma": 40,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 0,
+      "mode": "raw",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.13715099083837606,
+      "std": 0.0
+    },
+    {
+      "beta": 0.5,
+      "sigma": 0,
+      "mode": "clahe",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.21287622400010714,
+      "std": 0.0
+    },
+    {
+      "beta": 0.5,
+      "sigma": 0,
+      "mode": "nlm",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.30610010607082516,
+      "std": 0.0
+    },
+    {
+      "beta": 0.5,
+      "sigma": 0,
+      "mode": "both",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.2962130996738716,
+      "std": 0.0
+    },
+    {
+      "beta": 0.5,
+      "sigma": 10,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 3,
+      "mean": 0.3594442561658966,
+      "std": 0.015259422536064248
+    },
+    {
+      "beta": 0.5,
+      "sigma": 10,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.4022613037114276,
+      "std": 0.006479658907419659
+    },
+    {
+      "beta": 0.5,
+      "sigma": 10,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.36893933633564924,
+      "std": 0.03062703703464491
+    },
+    {
+      "beta": 0.5,
+      "sigma": 10,
+      "mode": "both",
+      "trials": 5,
+      "detected": 5,
+      "mean": 0.4479090245408015,
+      "std": 0.009183266598102964
+    },
+    {
+      "beta": 0.5,
+      "sigma": 25,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 25,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 25,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 25,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 40,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 40,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 40,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.5,
+      "sigma": 40,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 0,
+      "mode": "raw",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.19408194393606926,
+      "std": 0.0
+    },
+    {
+      "beta": 0.3,
+      "sigma": 0,
+      "mode": "clahe",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.2408577923854423,
+      "std": 0.0
+    },
+    {
+      "beta": 0.3,
+      "sigma": 0,
+      "mode": "nlm",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.39995221016691956,
+      "std": 0.0
+    },
+    {
+      "beta": 0.3,
+      "sigma": 0,
+      "mode": "both",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.31749995213395765,
+      "std": 0.0
+    },
+    {
+      "beta": 0.3,
+      "sigma": 10,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 10,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 10,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 1,
+      "mean": 0.44069454270617797,
+      "std": 0.0
+    },
+    {
+      "beta": 0.3,
+      "sigma": 10,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 25,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 25,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 25,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 25,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 40,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 40,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 40,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.3,
+      "sigma": 40,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 0,
+      "mode": "raw",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.3474730008896864,
+      "std": 0.0
+    },
+    {
+      "beta": 0.15,
+      "sigma": 0,
+      "mode": "clahe",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.21143868816095596,
+      "std": 0.0
+    },
+    {
+      "beta": 0.15,
+      "sigma": 0,
+      "mode": "nlm",
+      "trials": 1,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 0,
+      "mode": "both",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.29178751763392086,
+      "std": 0.0
+    },
+    {
+      "beta": 0.15,
+      "sigma": 10,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 10,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 10,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 10,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 25,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 25,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 25,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 25,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 40,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 40,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 40,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.15,
+      "sigma": 40,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 0,
+      "mode": "raw",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.4961598106619849,
+      "std": 0.0
+    },
+    {
+      "beta": 0.08,
+      "sigma": 0,
+      "mode": "clahe",
+      "trials": 1,
+      "detected": 1,
+      "mean": 0.3903931535441941,
+      "std": 0.0
+    },
+    {
+      "beta": 0.08,
+      "sigma": 0,
+      "mode": "nlm",
+      "trials": 1,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 0,
+      "mode": "both",
+      "trials": 1,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 10,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 10,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 10,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 10,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 25,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 25,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 25,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 25,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 40,
+      "mode": "raw",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 40,
+      "mode": "clahe",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 40,
+      "mode": "nlm",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    },
+    {
+      "beta": 0.08,
+      "sigma": 40,
+      "mode": "both",
+      "trials": 5,
+      "detected": 0,
+      "mean": null,
+      "std": null
+    }
+  ],
+  "lfw": {
+    "raw": {
+      "seed": 0,
+      "identities": 62,
+      "images": 3023,
+      "gallery": 30,
+      "genuine": 300,
+      "impostors": 100,
+      "detector_hit_rate": 0.9,
+      "mean_genuine": 0.4481366447934038,
+      "mean_impostor": 0.6485398887154444,
+      "curve": [
+        {
+          "threshold": 0.3,
+          "frr": 0.9766666666666667,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.35,
+          "frr": 0.92,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.4,
+          "frr": 0.7533333333333333,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.45,
+          "frr": 0.5033333333333333,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "frr": 0.24333333333333335,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.55,
+          "frr": 0.07333333333333333,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "frr": 0.02,
+          "far": 0.11
+        },
+        {
+          "threshold": 0.65,
+          "frr": 0.02,
+          "far": 0.59
+        },
+        {
+          "threshold": 0.7,
+          "frr": 0.02,
+          "far": 0.88
+        },
+        {
+          "threshold": 0.75,
+          "frr": 0.02,
+          "far": 0.99
+        },
+        {
+          "threshold": 0.8,
+          "frr": 0.02,
+          "far": 1.0
+        }
+      ],
+      "eer": {
+        "threshold": 0.5724489795918368,
+        "rate": 0.04938775510204082
+      }
+    },
+    "both": {
+      "seed": 0,
+      "identities": 62,
+      "images": 3023,
+      "gallery": 30,
+      "genuine": 300,
+      "impostors": 100,
+      "detector_hit_rate": 0.825,
+      "mean_genuine": 0.49872079107079487,
+      "mean_impostor": 0.6440189468875883,
+      "curve": [
+        {
+          "threshold": 0.3,
+          "frr": 1.0,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.35,
+          "frr": 0.9833333333333333,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.4,
+          "frr": 0.9066666666666666,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.45,
+          "frr": 0.76,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.5,
+          "frr": 0.5066666666666667,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.55,
+          "frr": 0.24666666666666667,
+          "far": 0.0
+        },
+        {
+          "threshold": 0.6,
+          "frr": 0.10333333333333333,
+          "far": 0.12
+        },
+        {
+          "threshold": 0.65,
+          "frr": 0.07666666666666666,
+          "far": 0.52
+        },
+        {
+          "threshold": 0.7,
+          "frr": 0.07666666666666666,
+          "far": 0.94
+        },
+        {
+          "threshold": 0.75,
+          "frr": 0.07666666666666666,
+          "far": 1.0
+        },
+        {
+          "threshold": 0.8,
+          "frr": 0.07666666666666666,
+          "far": 1.0
+        }
+      ],
+      "eer": {
+        "threshold": 0.5968354430379748,
+        "rate": 0.11240506329113925
+      }
+    }
+  }
+}

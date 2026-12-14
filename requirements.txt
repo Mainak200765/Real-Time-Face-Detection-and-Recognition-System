@@ -1,0 +1,7 @@
+setuptools==80.10.2
+numpy==2.2.6
+Pillow==11.3.0
+opencv-python==4.11.0.86
+click==8.2.1
+dlib-bin==19.24.6
+face-recognition-models==0.3.0
